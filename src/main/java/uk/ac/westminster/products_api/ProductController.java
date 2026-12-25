@@ -11,6 +11,16 @@ public class ProductController {
     // Spring creates the ProductService and hands it over.
     @Autowired
     private ProductService productService;
+    @GetMapping("/products")
+    public List<Product> getAllProducts() {
+        return productService.getAllProducts();
+    }
+
+    @PostMapping("/products/digital")
+    public Product addDigitalProduct(@RequestBody DigitalProduct product) {
+        return productService.addProduct(product);
+    }
+
     @GetMapping("/products/{id}")
     public Product getProductById(@PathVariable Long id) {
         return productService.getProductById(id).orElse(null);
