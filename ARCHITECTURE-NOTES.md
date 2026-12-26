@@ -22,18 +22,20 @@ The class diagram in Figure 1 shows the service pointing at the repository inter
 ## 4. Trade-off
 Storage in memory is straightforward, but the data disappears on restart and can't be shared between multiple servers. To move to a database, a new `ProductRepository` implementation would be required and the model classes would need to be made persistence-aware, but the service logic would remain the same.
 
-# Coursework self-audit
+# Self-audit (tutorial practice project)
 
-| LO | Evidence | Status |
+This audit covers this tutorial project only. The Enterprise Application coursework is a separate project.
+
+| LO | Evidence in this project | Status |
 |---|---|---|
 | LO1 | `Product`, its two subclasses and `Discountable` | Not sure (validation only covers some fields) |
 | LO2 | Controllers and `GlobalExceptionHandler` | Done |
 | LO3 | Layer audit, `src/test/java` (23 tests) | Done |
 | LO4 | This file and `TESTING-NOTES.md` | Missing sustainability and ethics points |
-| LO5 | `docs/diagrams`, `docs/images`, Git history | Missing AI-use notes |
+| LO5 | `docs/diagrams`, `docs/images`, Git history | Done |
 
-# Still to do
+# Still to do (coursework)
 
-1. Write the sustainability and ethics points (by 9 January 2027).
-2. Write the AI-use notes (by 9 January 2027).
-3. Check the validation rules against the assessment specification (by 16 January 2027).
+1. Create the private coursework repository, add the tutors and make the first commits (by 27 December 2026).
+2. Finish the coursework code and tests (by 1 January 2027).
+3. Finish the report, AI declaration and demo video, then submit (by 3 January 2027).
